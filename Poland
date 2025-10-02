@@ -1,0 +1,19 @@
+[
+    {
+        "question": "What does a blue circle with a white arrow indicate in Poland?",
+        "options": [
+            "Mandatory direction",
+            "No entry",
+            "Yield",
+            "Speed limit"
+        ],
+        "correctAnswer": 0,
+        "explanation": "In Poland, a blue circle with a white arrow indicates a mandatory direction that must be followed."
+    },
+    {
+        "question": "What is the speed limit in built-up areas in Poland?",
+        "options": ["30 km/h", "50 km/h", "70 km/h", "90 km/h"],
+        "correctAnswer": 1,
+        "explanation": "The speed limit in built-up areas in Poland is 50 km/h unless otherwise posted."
+    }
+]
